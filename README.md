@@ -64,6 +64,7 @@ LangChain is a powerful and extensible framework for building applications with 
 - **[LangGraph](https://github.com/langchain-ai/langgraph)** – Add stateful and graph-based reasoning to LangChain agents.
 - **[LangSmith](https://www.langchain.com/langsmith)** – LangChain’s debugging, tracing, and evaluation tool.
 - **[Griptape](https://github.com/griptape-ai/griptape)** – Alternative LLM framework that can integrate with LangChain ideas.
+- [IMBA Wallet Agent MCP & OpenAPI](https://github.com/IMBAwallet/agent-mcp) — MIT-licensed Streamable HTTP MCP servers and OpenAPI 3.0.3 (usable via `langchain-mcp-adapters`) giving LangChain agents spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, ~20,000 gift cards, and KYT checks with zero crypto-withdrawal endpoints.
 
 ## Production Tools & Deployment
 
