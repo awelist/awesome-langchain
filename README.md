@@ -67,6 +67,7 @@ LangChain is a powerful and extensible framework for building applications with 
 
 ## Production Tools & Deployment
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** – MIT-licensed self-hosted AI API gateway and token relay written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 - **[LangServe](https://github.com/langchain-ai/langserve)** – Package and deploy LangChain applications as APIs.
 - **[Helicone](https://www.helicone.ai/)** – Logging and monitoring for OpenAI & LangChain usage.
 - **[Modal](https://modal.com/)** – Serverless deployment for LangChain-powered apps.
