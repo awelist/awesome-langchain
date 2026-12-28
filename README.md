@@ -1,11 +1,10 @@
-# Awesome LangChain [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome LangChain [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
+[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
+[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
+[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
 [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
+[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
 [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of resources, tools, examples, and projects using [LangChain](https://www.langchain.com/), the framework for developing applications powered by language models.
@@ -79,11 +78,11 @@ LangChain is a powerful and extensible framework for building applications with 
 
 ## Related Awesome Lists
 
-- **[Awesome ChatGPT](https://github.com/brandonhimpfen/awesome-chatgpt)**
-- **[Awesome Prompt Engineering](https://github.com/brandonhimpfen/awesome-prompt-engineering)**
-- **[Awesome Generative AI](https://github.com/brandonhimpfen/awesome-generative-ai)**
-- **[Awesome LLMOps](https://github.com/brandonhimpfen/awesome-llmops)**
-- **[Awesome OpenAI](https://github.com/brandonhimpfen/awesome-openai)**
+- **[Awesome ChatGPT](https://github.com/awelist/awesome-chatgpt)**
+- **[Awesome Prompt Engineering](https://github.com/awelist/awesome-prompt-engineering)**
+- **[Awesome Generative AI](https://github.com/awelist/awesome-generative-ai)**
+- **[Awesome LLMOps](https://github.com/awelist/awesome-llmops)**
+- **[Awesome OpenAI](https://github.com/awelist/awesome-openai)**
 
 ## Contribute
 
@@ -93,4 +92,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
