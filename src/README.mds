@@ -8,64 +8,64 @@ doc "Awesome LangChain" {
 
 toc = auto
   section "Official Resources" {
-    | - **[LangChain Website](https://www.langchain.com/)** – Official site with docs, guides, and examples.
-    | - **[LangChain GitHub](https://github.com/langchain-ai/langchain)** – Main open-source repo.
-    | - **[LangChain Docs](https://docs.langchain.com/)** – Extensive documentation and API references.
-    | - **[LangChainJS](https://github.com/langchain-ai/langchainjs)** – JavaScript/TypeScript version of LangChain.
-    | - **[LangServe](https://github.com/langchain-ai/langserve)** – Tool for deploying LangChain apps as REST APIs.
+    | - [LangChain Website](https://www.langchain.com/) – Official site with docs, guides, and examples.
+    | - [LangChain GitHub](https://github.com/langchain-ai/langchain) – Main open-source repo.
+    | - [LangChain Docs](https://docs.langchain.com/) – Extensive documentation and API references.
+    | - [LangChainJS](https://github.com/langchain-ai/langchainjs) – JavaScript/TypeScript version of LangChain.
+    | - [LangServe](https://github.com/langchain-ai/langserve) – Tool for deploying LangChain apps as REST APIs.
   }
 
   section "Learning Resources" {
-    | - **[LangChain YouTube Channel](https://www.youtube.com/@LangChain)** – Tutorials, demos, and walkthroughs.
-    | - **[LangChain Cookbook](https://github.com/hwchase17/langchain-cookbook)** – Recipes and guides for using LangChain effectively.
-    | - **[LangChain with OpenAI](https://blog.langchain.dev/langchain-openai/)** – Guide on integrating LangChain with OpenAI models.
-    | - **[LangChain Bootcamp (DeepLearning.AI)](https://www.deeplearning.ai/short-courses/langchain/)** – Free short course for LangChain.
+    | - [LangChain YouTube Channel](https://www.youtube.com/@LangChain) – Tutorials, demos, and walkthroughs.
+    | - [LangChain Cookbook](https://github.com/hwchase17/langchain-cookbook) – Recipes and guides for using LangChain effectively.
+    | - [LangChain with OpenAI](https://blog.langchain.dev/langchain-openai/) – Guide on integrating LangChain with OpenAI models.
+    | - [LangChain Bootcamp (DeepLearning.AI)](https://www.deeplearning.ai/short-courses/langchain/) – Free short course for LangChain.
   }
 
   section "Community Projects & Examples" {
-    | - **[LangChainHub](https://github.com/langchain-ai/langchainhub)** – Community-contributed chains, agents, and prompts.
-    | - **[AgentGPT](https://github.com/reworkd/AgentGPT)** – Autonomous agents built using LangChain.
-    | - **[FlowiseAI](https://github.com/FlowiseAI/Flowise)** – Low-code tool to build LLM flows using LangChain.
-    | - **[GPT Researcher](https://github.com/assafelovic/gpt-researcher)** – Fully automated agent that writes research reports using LangChain.
+    | - [LangChainHub](https://github.com/langchain-ai/langchainhub) – Community-contributed chains, agents, and prompts.
+    | - [AgentGPT](https://github.com/reworkd/AgentGPT) – Autonomous agents built using LangChain.
+    | - [FlowiseAI](https://github.com/FlowiseAI/Flowise) – Low-code tool to build LLM flows using LangChain.
+    | - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) – Fully automated agent that writes research reports using LangChain.
   }
 
   section "Templates & Boilerplates" {
-    | - **[LangChain Chat Template](https://github.com/kyrolabs/langchain-chat-template)** – Next.js + LangChain + Pinecone starter.
-    | - **[LangChain Next.js Starter](https://github.com/zahidkhawaja/langchain-nextjs-template)** – AI SaaS boilerplate using LangChain and OpenAI.
-    | - **[LangChain + Supabase Starter](https://github.com/mayooear/langchain-supabase-chatbot)** – Build chatbots with LangChain and Supabase.
+    | - [LangChain Chat Template](https://github.com/kyrolabs/langchain-chat-template) – Next.js + LangChain + Pinecone starter.
+    | - [LangChain Next.js Starter](https://github.com/zahidkhawaja/langchain-nextjs-template) – AI SaaS boilerplate using LangChain and OpenAI.
+    | - [LangChain + Supabase Starter](https://github.com/mayooear/langchain-supabase-chatbot) – Build chatbots with LangChain and Supabase.
   }
 
   section "Integrations" {
-    | - **[Pinecone](https://www.pinecone.io/)** – Vector database used in many LangChain retrieval apps.
-    | - **[Weaviate](https://weaviate.io/)** – Semantic vector search engine used with LangChain.
-    | - **[Chroma](https://www.trychroma.com/)** – Open-source embedding database for LangChain.
-    | - **[LlamaIndex](https://www.llamaindex.ai/)** – Integrates well with LangChain for connecting LLMs to external data.
+    | - [Pinecone](https://www.pinecone.io/) – Vector database used in many LangChain retrieval apps.
+    | - [Weaviate](https://weaviate.io/) – Semantic vector search engine used with LangChain.
+    | - [Chroma](https://www.trychroma.com/) – Open-source embedding database for LangChain.
+    | - [LlamaIndex](https://www.llamaindex.ai/) – Integrates well with LangChain for connecting LLMs to external data.
   }
 
   section "Tools & Extensions" {
-    | - **[LangGraph](https://github.com/langchain-ai/langgraph)** – Add stateful and graph-based reasoning to LangChain agents.
-    | - **[LangSmith](https://www.langchain.com/langsmith)** – LangChain’s debugging, tracing, and evaluation tool.
-    | - **[Griptape](https://github.com/griptape-ai/griptape)** – Alternative LLM framework that can integrate with LangChain ideas.
+    | - [LangGraph](https://github.com/langchain-ai/langgraph) – Add stateful and graph-based reasoning to LangChain agents.
+    | - [LangSmith](https://www.langchain.com/langsmith) – LangChain’s debugging, tracing, and evaluation tool.
+    | - [Griptape](https://github.com/griptape-ai/griptape) – Alternative LLM framework that can integrate with LangChain ideas.
   }
 
   section "Production Tools & Deployment" {
-    | - **[LangServe](https://github.com/langchain-ai/langserve)** – Package and deploy LangChain applications as APIs.
-    | - **[Helicone](https://www.helicone.ai/)** – Logging and monitoring for OpenAI & LangChain usage.
-    | - **[Modal](https://modal.com/)** – Serverless deployment for LangChain-powered apps.
+    | - [LangServe](https://github.com/langchain-ai/langserve) – Package and deploy LangChain applications as APIs.
+    | - [Helicone](https://www.helicone.ai/) – Logging and monitoring for OpenAI & LangChain usage.
+    | - [Modal](https://modal.com/) – Serverless deployment for LangChain-powered apps.
   }
 
   section "Open Source Projects" {
-    | - **[Autogen](https://github.com/microsoft/autogen)** – Microsoft’s multi-agent framework (not LangChain-exclusive, but compatible).
-    | - **[ChatLangChain](https://github.com/hwchase17/chat-langchain)** – Demo chatbot using LangChain and Streamlit.
-    | - **[BabyAGI](https://github.com/yoheinakajima/babyagi)** – Simple task management agent powered by LangChain.
+    | - [Autogen](https://github.com/microsoft/autogen) – Microsoft’s multi-agent framework (not LangChain-exclusive, but compatible).
+    | - [ChatLangChain](https://github.com/hwchase17/chat-langchain) – Demo chatbot using LangChain and Streamlit.
+    | - [BabyAGI](https://github.com/yoheinakajima/babyagi) – Simple task management agent powered by LangChain.
   }
 
   section "Related Awesome Lists" {
-    | - **[Awesome ChatGPT](https://github.com/awelist/awesome-chatgpt)**
-    | - **[Awesome Prompt Engineering](https://github.com/awelist/awesome-prompt-engineering)**
-    | - **[Awesome Generative AI](https://github.com/awelist/awesome-generative-ai)**
-    | - **[Awesome LLMOps](https://github.com/awelist/awesome-llmops)**
-    | - **[Awesome OpenAI](https://github.com/awelist/awesome-openai)**
+    | - [Awesome ChatGPT](https://github.com/awelist/awesome-chatgpt)
+    | - [Awesome Prompt Engineering](https://github.com/awelist/awesome-prompt-engineering)
+    | - [Awesome Generative AI](https://github.com/awelist/awesome-generative-ai)
+    | - [Awesome LLMOps](https://github.com/awelist/awesome-llmops)
+    | - [Awesome OpenAI](https://github.com/awelist/awesome-openai)
   }
 
   section "Contribute" {
